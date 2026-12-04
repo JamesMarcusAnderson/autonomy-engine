@@ -17,6 +17,61 @@
    "completed": null
   },
   {
+   "id": "gh-social-verum",
+   "kind": "build-page",
+   "title": "Generate and set the social-preview image for Verum-Bespoke-Singularity",
+   "source": "~/workspace/github-supremacy-2026-12-03/REPORT.md \u00a75a",
+   "detail": "No custom social preview is set on Verum-Bespoke-Singularity; every shared link renders as a bare text card. Generate a 1280x640 social-preview image for the repo in the project's own visual identity (original artwork only, no third-party logos or text copied from elsewhere), save it under ~/workspace/goals/best-github-on-the-entire-platform/staged/social-previews/, and set it via the GitHub web UI (Settings \u2192 Social preview) \u2014 setting it needs the live browser; if this run has no browser, stage the image, mark the unit blocked with reason 'needs browser to set social preview', and move on. Verify by fetching the repo page's og:image after setting.",
+   "status": "queued",
+   "result": null,
+   "created": "2026-12-04T01:50:00-06:00",
+   "completed": null
+  },
+  {
+   "id": "gh-social-fst",
+   "kind": "build-page",
+   "title": "Generate and set the social-preview image for firmware-security-toolkit",
+   "source": "~/workspace/github-supremacy-2026-12-03/REPORT.md \u00a75a",
+   "detail": "No custom social preview is set on firmware-security-toolkit; every shared link renders as a bare text card. Generate a 1280x640 social-preview image for the repo in the project's own visual identity (original artwork only, no third-party logos or text copied from elsewhere), save it under ~/workspace/goals/best-github-on-the-entire-platform/staged/social-previews/, and set it via the GitHub web UI (Settings \u2192 Social preview) \u2014 setting it needs the live browser; if this run has no browser, stage the image, mark the unit blocked with reason 'needs browser to set social preview', and move on. Verify by fetching the repo page's og:image after setting.",
+   "status": "queued",
+   "result": null,
+   "created": "2026-12-04T01:50:00-06:00",
+   "completed": null
+  },
+  {
+   "id": "gh-social-bareboard",
+   "kind": "build-page",
+   "title": "Generate and set the social-preview image for bareboard (bareboardorg/bareboard)",
+   "source": "~/workspace/github-supremacy-2026-12-03/REPORT.md \u00a75a",
+   "detail": "No custom social preview is set on bareboard (bareboardorg/bareboard); every shared link renders as a bare text card. Generate a 1280x640 social-preview image for the repo in the project's own visual identity (original artwork only, no third-party logos or text copied from elsewhere), save it under ~/workspace/goals/best-github-on-the-entire-platform/staged/social-previews/, and set it via the GitHub web UI (Settings \u2192 Social preview) \u2014 setting it needs the live browser; if this run has no browser, stage the image, mark the unit blocked with reason 'needs browser to set social preview', and move on. Verify by fetching the repo page's og:image after setting.",
+   "status": "queued",
+   "result": null,
+   "created": "2026-12-04T01:50:00-06:00",
+   "completed": null
+  },
+  {
+   "id": "gh-ship-chair-control",
+   "kind": "push",
+   "title": "Ship Chair Control as its own GitHub repo (chair-control)",
+   "source": "~/workspace/github-supremacy-2026-12-03/REPORT.md \u00a75a \u00a75 item 7; source ~/workspace/bareboard-site/pmd-control.html + pmd-control.js + pmd-control.css",
+   "detail": "Ship Chair Control v1 as its own public repo 'chair-control' under JamesMarcusAnderson. Source: ~/workspace/bareboard-site/pmd-control.html/.js/.css (28/28 checks passed). The HTML is a bareboard.org page (references /style.css, /mobile.css, /i18n.css, /quotes.css and site nav) \u2014 first build a standalone version: strip site chrome, bundle only the CSS the app needs, keep the R-net driver + simulator + fault decoding intact, re-run the 28 checks against the standalone build. Then create the repo via the GitHub web UI, push index.html + app files + README (what it is, the read-only-on-real-hardware safety rule, simulator instructions) + MIT LICENSE. Close with the live repo URL as evidence.",
+   "status": "queued",
+   "result": null,
+   "created": "2026-12-04T01:50:00-06:00",
+   "completed": null
+  },
+  {
+   "id": "gh-ship-w3-verify",
+   "kind": "push",
+   "title": "Ship w3-verify \u2014 the W\u00b3 Watchmen methodology as a citable public repo",
+   "source": "~/workspace/github-supremacy-2026-12-03/REPORT.md \u00a75a \u00a75 item 7; gap audit ~/workspace/goals/best-github-on-the-entire-platform/gap-audit-2026-12-02.md proposal #4",
+   "detail": "The W\u00b3 'Who Watches the Watchmen?' methodology (28 instruments: 21 full + 7 summarized \u2014 the corrected counts) exists only as site content. Assemble it into a standalone repo under JamesMarcusAnderson named w3-verify: the methodology written as a citable standard (original text drawn from the site's Watchmen material in ~/workspace/bareboard-site \u2014 find the current pages/data first), instrument list with the 21 full + 7 summarized split stated exactly, a README that makes the standard citable (version, how to cite, how to apply it). Touchstone-clean tree. Repo creation via GitHub web UI (connector returns 403 on create); pushes via connector push-files. Verify public + README rendering. License is James's pending call \u2014 ship without a LICENSE file and note it, rather than choosing for him.",
+   "status": "queued",
+   "result": null,
+   "created": "2026-12-04T01:50:00-06:00",
+   "completed": null
+  },
+  {
    "id": "mb-epox-collect",
    "kind": "collect",
    "title": "Collect EPoX motherboard manuals (EP- model-coded boards)",
@@ -301,61 +356,6 @@
    "title": "First-lesson page: Smart TVs (Samsung Tizen, LG webOS, Android TV) (P2-14)",
    "source": "~/workspace/bareboard-content-queue.json item P2-14",
    "detail": "Build the first-lesson page for Smart TVs (Samsung Tizen, LG webOS, Android TV) to the BareBoard standard: original writing, plain language, every term defined, exploded/teardown guidance only from public manufacturer or public-record sources (label partial/manual-only coverage honestly, never fabricate a diagram), fault guidance, safety text, the full record (recalls, lawsuits, regulator actions, repair-hostility \u2014 documented facts sourced, allegations labeled unverified), and hyperlinks to the manuals/datasheets for the device and its named components. Follow the model of the existing lesson pages in ~/workspace/bareboard-site. Run site QC (PROBLEMS 0, 0 broken links), push live under standing authorization, verify live, and mark P2-14 done in ~/workspace/bareboard-content-queue.json.",
-   "status": "queued",
-   "result": null,
-   "created": "2026-12-04T01:50:00-06:00",
-   "completed": null
-  },
-  {
-   "id": "gh-social-verum",
-   "kind": "build-page",
-   "title": "Generate and set the social-preview image for Verum-Bespoke-Singularity",
-   "source": "~/workspace/github-supremacy-2026-12-03/REPORT.md \u00a75a",
-   "detail": "No custom social preview is set on Verum-Bespoke-Singularity; every shared link renders as a bare text card. Generate a 1280x640 social-preview image for the repo in the project's own visual identity (original artwork only, no third-party logos or text copied from elsewhere), save it under ~/workspace/goals/best-github-on-the-entire-platform/staged/social-previews/, and set it via the GitHub web UI (Settings \u2192 Social preview) \u2014 setting it needs the live browser; if this run has no browser, stage the image, mark the unit blocked with reason 'needs browser to set social preview', and move on. Verify by fetching the repo page's og:image after setting.",
-   "status": "queued",
-   "result": null,
-   "created": "2026-12-04T01:50:00-06:00",
-   "completed": null
-  },
-  {
-   "id": "gh-social-fst",
-   "kind": "build-page",
-   "title": "Generate and set the social-preview image for firmware-security-toolkit",
-   "source": "~/workspace/github-supremacy-2026-12-03/REPORT.md \u00a75a",
-   "detail": "No custom social preview is set on firmware-security-toolkit; every shared link renders as a bare text card. Generate a 1280x640 social-preview image for the repo in the project's own visual identity (original artwork only, no third-party logos or text copied from elsewhere), save it under ~/workspace/goals/best-github-on-the-entire-platform/staged/social-previews/, and set it via the GitHub web UI (Settings \u2192 Social preview) \u2014 setting it needs the live browser; if this run has no browser, stage the image, mark the unit blocked with reason 'needs browser to set social preview', and move on. Verify by fetching the repo page's og:image after setting.",
-   "status": "queued",
-   "result": null,
-   "created": "2026-12-04T01:50:00-06:00",
-   "completed": null
-  },
-  {
-   "id": "gh-social-bareboard",
-   "kind": "build-page",
-   "title": "Generate and set the social-preview image for bareboard (bareboardorg/bareboard)",
-   "source": "~/workspace/github-supremacy-2026-12-03/REPORT.md \u00a75a",
-   "detail": "No custom social preview is set on bareboard (bareboardorg/bareboard); every shared link renders as a bare text card. Generate a 1280x640 social-preview image for the repo in the project's own visual identity (original artwork only, no third-party logos or text copied from elsewhere), save it under ~/workspace/goals/best-github-on-the-entire-platform/staged/social-previews/, and set it via the GitHub web UI (Settings \u2192 Social preview) \u2014 setting it needs the live browser; if this run has no browser, stage the image, mark the unit blocked with reason 'needs browser to set social preview', and move on. Verify by fetching the repo page's og:image after setting.",
-   "status": "queued",
-   "result": null,
-   "created": "2026-12-04T01:50:00-06:00",
-   "completed": null
-  },
-  {
-   "id": "gh-ship-chair-control",
-   "kind": "push",
-   "title": "Ship Chair Control as its own GitHub repo (chair-control)",
-   "source": "~/workspace/github-supremacy-2026-12-03/REPORT.md \u00a75a \u00a75 item 7; source ~/workspace/bareboard-site/pmd-control.html + pmd-control.js + pmd-control.css",
-   "detail": "Chair Control v1 is finished, tested software (28/28 checks: phone-browser web app, R-net driver + full simulator, fault decoding from the site's tables, owner parameter control with backup-before-write and range validation; real hardware stays read-only until the write path is bench-proven \u2014 state that limit plainly in the README). It sits invisible inside the site repo while PMD is the stated first priority. Create a standalone repo under JamesMarcusAnderson named chair-control: the three source files, a README (what it is, how to run it, the read-only-on-real-hardware limit, simulator instructions), the test suite, and a Touchstone-clean tree (run Touchstone, fix or allowlist honestly). Repo creation goes through the GitHub web UI (connector repo creation returns 403); file pushes via the connector push-files tool. Verify the repo is public with README rendering. License choice is James's pending call \u2014 if no LICENSE decision exists, ship without a LICENSE file and note that in the README rather than choosing one for him.",
-   "status": "queued",
-   "result": null,
-   "created": "2026-12-04T01:50:00-06:00",
-   "completed": null
-  },
-  {
-   "id": "gh-ship-w3-verify",
-   "kind": "push",
-   "title": "Ship w3-verify \u2014 the W\u00b3 Watchmen methodology as a citable public repo",
-   "source": "~/workspace/github-supremacy-2026-12-03/REPORT.md \u00a75a \u00a75 item 7; gap audit ~/workspace/goals/best-github-on-the-entire-platform/gap-audit-2026-12-02.md proposal #4",
-   "detail": "The W\u00b3 'Who Watches the Watchmen?' methodology (28 instruments: 21 full + 7 summarized \u2014 the corrected counts) exists only as site content. Assemble it into a standalone repo under JamesMarcusAnderson named w3-verify: the methodology written as a citable standard (original text drawn from the site's Watchmen material in ~/workspace/bareboard-site \u2014 find the current pages/data first), instrument list with the 21 full + 7 summarized split stated exactly, a README that makes the standard citable (version, how to cite, how to apply it). Touchstone-clean tree. Repo creation via GitHub web UI (connector returns 403 on create); pushes via connector push-files. Verify public + README rendering. License is James's pending call \u2014 ship without a LICENSE file and note it, rather than choosing for him.",
    "status": "queued",
    "result": null,
    "created": "2026-12-04T01:50:00-06:00",

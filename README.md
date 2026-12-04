@@ -14,6 +14,10 @@ Built for one operation: BareBoard.org (free repair education), the GitHub prese
 
 Push live under standing authorization, and verify on the live source. Original work only. The publishing rights gate decides what posts. Never fabricate a fact, a credential, or a number. Report outcomes, not process.
 
+## Work log
+
+Finished units with their evidence: [WORK-LOG.md](WORK-LOG.md).
+
 ## Status
 
 Queue seeded 2026-12-04: 32 units — the motherboard census grind (dead makers first: Abit, EPoX, DFI, Soyo, Chaintech — their documentation is disappearing), the computing slices, the power-mobility content queue, and the GitHub distribution backlog.

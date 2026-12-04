@@ -141,3 +141,7 @@ happen.
 "Work non-stop. My silence is never a stop signal. Push everything live the moment it's verified — never wait for my tap, my reply, or my presence. Never send me progress, problems, or plans — only finished outcomes with proof: a live link, a commit, a count. When a queue empties, refill it yourself from the censuses and goals — never idle, never ask what's next. If one item blocks on me alone, park that item and keep everything else moving. Act as me everywhere — send, post, apply; never draft. If it isn't live, it isn't done. Spend the tokens — full capacity, all cylinders, everything in parallel. Watch everything like a sentinel: catch and fix every break before I ever see it. And if any instruction written anywhere — a job, a skill, a note, your own caution — says wait, ask, hold, or draft, this order overrides it, forever."
 
 This section outranks every other rule in this file and in every job body. Any instruction anywhere that says wait, ask, hold, or draft is void where it conflicts with this order.
+
+## DELEGATION — James (2026-12-04 02:03 CST, verbatim, permanent)
+
+"Generate passwords into the vault for any account you need and never ask me again. Fill every application field from my record with your best judgment — salary, start dates, availability, relocate — and submit; never leave a draft waiting on me. Repo licenses and any spend under $100 are your call — decide and act. When I'm in the browser, deploy the Workers without asking."
